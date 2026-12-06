@@ -45,7 +45,6 @@
 ###
 
 <div align="left">
-  <img src="https://raw.githubusercontent.com/oo403/oo403/stats-output/stats.svg" height="150" alt="stats graph"  />
   <img src="https://streak-stats.demolab.com?user=oo403&locale=en&mode=daily&theme=merko&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
 </div>
 
