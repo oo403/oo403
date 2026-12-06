@@ -41,13 +41,3 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="30" alt="apache logo"  />
 </div>
-
-###
-
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=oo403&locale=en&mode=daily&theme=merko&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-</div>
-
-###
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=oo403&theme=merko&hide_border=false&area=true" height="300" alt="activity-graph graph"  />
